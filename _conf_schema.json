@@ -1,0 +1,20 @@
+{
+  "ingest_token": {
+    "description": "iPhone 上传口令",
+    "type": "string",
+    "default": "",
+    "hint": "Health Auto Export 或 Marrow 的请求头 api-key 填同一个值。留空则拒绝所有上传。不要把 7790 端口映射到公网。"
+  },
+  "listen_port": {
+    "description": "接收端口",
+    "type": "int",
+    "default": 7790,
+    "hint": "手机 POST 到 http://运行 AstrBot 的电脑:7790/apple-health 。电脑需要先装好 Body Monitor，端口保持 7788。"
+  },
+  "upstream_url": {
+    "description": "找不到身体监测数据库时转发到这里",
+    "type": "string",
+    "default": "http://127.0.0.1:7788/upload",
+    "hint": "Body Monitor 已经写过数据之后会直接写入它的库，不再走这个地址。"
+  }
+}

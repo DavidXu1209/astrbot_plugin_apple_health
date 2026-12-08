@@ -1,0 +1,13 @@
+name: astrbot_plugin_apple_health
+display_name: 苹果健康监控
+desc: |
+  把 iPhone「健康」里导出的心率、静息心率、步数、睡眠、血氧、体重和体脂收进来，写入已经装好的 Body Monitor。
+  查询、基线和主动关心仍由 Body Monitor 负责。手机需要用 Health Auto Export 或 Marrow 把 JSON 推到这台电脑，本插件不连接苹果的服务器。
+  上传需要口令。不要把接收端口映射到公网。
+version: v0.1.0
+author: David Xu
+repo: https://github.com/DavidXu1209/astrbot_plugin_apple_health
+short_desc: 接收 Apple Health 导出，交给 Body Monitor 做基线和关心。
+support_platforms:
+  - aiocqhttp
+astrbot_version: ">=4.16"
