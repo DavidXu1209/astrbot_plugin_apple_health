@@ -1,5 +1,7 @@
 # 苹果健康监控
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![Engine](https://img.shields.io/badge/Engine-AstrBot-green) ![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey) ![Plugin](https://img.shields.io/badge/Plugin-Apple%20Health-orange) ![License](https://img.shields.io/badge/License-MIT-yellow)
+
 把 iPhone「健康」里导出的心率、静息心率、步数、睡眠、血氧、体重和体脂收进来，写入已经装好的 Body Monitor。查询、基线和主动关心仍由 Body Monitor 负责。
 
 本插件不连接苹果的服务器。手机上的导出 App 把 JSON 推到运行 AstrBot 的这台电脑。
